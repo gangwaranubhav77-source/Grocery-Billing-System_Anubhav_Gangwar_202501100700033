@@ -1,19 +1,33 @@
-Grocery Store Billing System using Python - Case Study 1 for Python for Engineers (AI102P)
+# Grocery-Biling-System_Anubhav-Gangwar_202501100700033
 
-Problem Statement
+Grocery Billing System as Case Study 1 for CA1 in Python for Engineers (AI102P)
+
+## Case Study Title:
+Grocery Store Billing System using Python
+
+## Problem Statement:
 A grocery store wants to calculate the total cost of items purchased by a customer.
+* Calculate the total cost of 3 different items.
+* Add a 10% discount if the total exceeds $50.
+* Display the final payable amount.
 
-Calculate the total cost of 3 different items.
-Add a 10% discount if the total exceeds $50.
-Display the final payable amount.
-Approach
-Accept price input for 3 grocery items using input()
-Calculate total cost by adding all 3 prices
-Apply 10% discount if total > $50 using if-condition
-Display Original Total, Discount (if applicable), and Final Amount
-Use proper indentation and comments as required
-Student Details
-Name: Akash
-Roll No: 202501100700018
-Branch: ECE
-Course: Python for Engineers (AI102P)
+## Approach:
+* Take input from the user and store in 3 variables (price1, price2, price3)
+* Calculate Total as sum of 3 prices
+* If Total is greater than $50 then apply 10% discount
+* Print the final total
+
+## Sample Output:
+Enter Price for item 1: 12
+Enter Price for item 2: 18
+Enter Price for item 3: 25
+Original Total : $55.0
+Discount Applied : Yes
+Final Amount : $49.5
+---
+Enter Price for item 1: 15
+Enter Price for item 2: 20
+Enter Price for item 3: 10
+Original Total : $45.0
+Discount Applied : No
+Final Amount : $45.0
